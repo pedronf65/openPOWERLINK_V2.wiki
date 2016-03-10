@@ -1,6 +1,6 @@
 Steps to compile the stack in kernel driver mode, the EdrvFec.c kernel driver and the demo_cn_console app.
 
-    create base folders, get the code, the git command will create a openPOWERLINK_V2 folder:
+    create base folders, get the code, the git clone creates a openPOWERLINK_V2 folder:
     $ mkdir dev
     $ cd dev
     $ mkdir github-pedronf65
